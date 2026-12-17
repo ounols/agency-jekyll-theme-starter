@@ -62,7 +62,7 @@ graphics:
     brief:
       problem: "보급형 기기까지 고려한 모바일 브라우저에서 3D 오픈월드를 구동해야 했습니다."
       role: "5인 프로젝트에서 렌더링과 배경 최적화 전반, 텍스처 가이드라인 수립을 맡았습니다."
-      result: "갤럭시 S10 브라우저에서 RAM 700MB, 50fps를 달성했습니다."
+      result: "iPhone SE3·갤럭시 S10·플립3 브라우저에서 RAM 700MB, 50fps를 달성했습니다."
     desc: "<h5>아티스트와 소통하며 환경을 조율하고,<br>렌더링 및 배경 최적화를 전반적으로 담당</h5>"
     tags: [2023 ~ 2024, 5인 소규모 외주 프로젝트, URP, WebGL, HLSL, 모바일 최적화]
     images:
@@ -76,7 +76,7 @@ graphics:
         - icon: "fa-solid fa-paint-brush"
           label: "셰이더 최적화"
         - icon: "fa-solid fa-mobile-alt"
-          label: "갤럭시 S10 브라우저 기종<br>RAM 700MB · 50fps 달성"
+          label: "iPhone SE3·갤럭시 S10·플립3<br>RAM 700MB<br>50fps 달성"
       - src: "/assets/img/projects/boh-project/IMG_7211.jpg"
         caption: "갤럭시 플립 3 기종에서 배경 테스트 중인 화면"
         stack:
